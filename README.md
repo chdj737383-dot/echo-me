@@ -1,4 +1,4 @@
-# WangChi AI
+# EchoMe
 
 用自己的聊天记录微调一个像自己的 AI，跑在微信官方 ClawBot 上。
 
